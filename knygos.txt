@@ -1,0 +1,15 @@
+1;The Old Man and the Sea;Ernest Hemingway;1952;5
+2;Nineteen Eighty-Four;George Orwell;1949;7
+3;The Little Prince;Antoine de Saint-Exupery;1943;10
+4;To Kill a Mockingbird;Harper Lee;1960;4
+5;Pride and Prejudice;Jane Austen;1813;6
+6;The Great Gatsby;F. Scott Fitzgerald;1925;3
+7;Crime and Punishment;Fyodor Dostoevsky;1866;2
+8;Brave New World;Aldous Huxley;1932;5
+9;The Hobbit;J.R.R. Tolkien;1937;8
+10;Fahrenheit 451;Ray Bradbury;1953;4
+11;The Catcher in the Rye;J.D. Salinger;1951;3
+12;Moby Dick;Herman Melville;1851;2
+13;War and Peace;Leo Tolstoy;1869;1
+14;The Picture of Dorian Gray;Oscar Wilde;1890;4
+15;Animal Farm;George Orwell;1945;6

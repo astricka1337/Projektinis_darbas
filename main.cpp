@@ -44,7 +44,7 @@ void paieskaPagalAutoriu(const vector<Knyga>& knygos);
 void rikiuotiPagalMetus(vector<Knyga>& knygos);
 
 int main() {
-        vector<Knyga> knygos = nuskaitytiKnygas(failo_pavadinimas);
+    vector<Knyga> knygos = nuskaitytiKnygas(failo_pavadinimas);
     int pasirinkimas;
 
     do {
@@ -95,8 +95,6 @@ int main() {
 // darbas su failu
 
 // Nuskaito knygu sarasa is tekstinio failo.
-// Kiekviena eilute faile atitinka viena knyga, laukai atskirti SKYRIKLIS simboliu:
-// id;pavadinimas;autorius;metai;kiekis
 vector<Knyga> nuskaitytiKnygas(const string& failoPavadinimas) {
     vector<Knyga> knygos;
     ifstream failas(failoPavadinimas);
@@ -135,7 +133,7 @@ vector<Knyga> nuskaitytiKnygas(const string& failoPavadinimas) {
     return knygos;
 }
 
-// Irasoma visa knygu sarasa atgal i tekstini faila (perraso sena turini nauju).
+// Irasoma visa knygu sarasa atgal i tekstini faila.
 void irasytiKnygas(const string& failoPavadinimas, const vector<Knyga>& knygos) {
     ofstream failas(failoPavadinimas);
 
@@ -152,7 +150,6 @@ void irasytiKnygas(const string& failoPavadinimas, const vector<Knyga>& knygos) 
 
 // vartotojo sasaja
 
-// Pagrindinio meniu atvaizdavimas.
 void rodytiMeniu() {
     cout << "\n**********BIBLIOTEKOS KNYGU APSKAITA**********" << endl;
     cout << "1. Rodyti visas knygas" << endl;
@@ -167,13 +164,11 @@ void rodytiMeniu() {
     cout << "Jusu pasirinkimas: ";
 }
 
-// Atspausdina viena knygos eilute. Naudojama keliose vietose, kad nesikartotu kodas.
 void rodytiKnygosEilute(const Knyga& k) {
     cout << k.id << " | " << k.pavadinimas << " | " << k.autorius
          << " | " << k.metai << " | " << k.kiekis << endl;
 }
 
-// READ (visi irasai) - atspausdina visu knygu sarasa.
 void rodytiVisasKnygas(const vector<Knyga>& knygos) {
     if (knygos.empty()) {
         cout << "\nKnygu sarase nera irasu." << endl;
@@ -188,7 +183,6 @@ void rodytiVisasKnygas(const vector<Knyga>& knygos) {
     }
 }
 
-// READ (vienas irasas) - atspausdina viena knyga pagal vartotojo ivesta ID.
 void rodytiVienaKnyga(const vector<Knyga>& knygos) {
     int id;
     cout << "\nIveskite knygos ID: ";
